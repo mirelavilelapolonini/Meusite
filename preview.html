@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Odontológica</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Montserrat,sans-serif;
+background:#FAF8F5;
+color:#444;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(250,248,245,.95);
+backdrop-filter:blur(8px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+z-index:999;
+box-shadow:0 3px 10px rgba(0,0,0,.05);
+}
+
+.logo{
+font-size:32px;
+font-family:'Cormorant Garamond',serif;
+font-weight:700;
+color:#9D8660;
+}
+
+nav a{
+margin-left:35px;
+text-decoration:none;
+color:#555;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#B89A6A;
+}
+
+.hero{
+
+height:100vh;
+background:
+linear-gradient(rgba(250,248,245,.70),rgba(250,248,245,.75)),
+url("https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1800&q=80");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+
+}
+
+.hero h1{
+
+font-family:'Cormorant Garamond',serif;
+font-size:72px;
+color:#7C6647;
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:22px;
+max-width:750px;
+line-height:1.8;
+
+}
+
+.botao{
+
+margin-top:40px;
+display:inline-block;
+padding:16px 40px;
+background:#B89A6A;
+color:white;
+text-decoration:none;
+border-radius:50px;
+transition:.4s;
+
+}
+
+.botao:hover{
+
+background:#9D8660;
+
+}
+
+section{
+
+padding:110px 10%;
+
+}
+
+.titulo{
+
+text-align:center;
+font-size:50px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:60px;
+color:#7C6647;
+
+}
+
+.sobre{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+
+}
+
+.sobre img{
+
+width:100%;
+border-radius:20px;
+
+}
+
+.sobre p{
+
+line-height:2;
+font-size:17px;
+
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:35px;
+
+}
+
+.card{
+
+background:white;
+padding:40px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.06);
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card h3{
+
+margin-bottom:20px;
+font-family:'Cormorant Garamond',serif;
+font-size:34px;
+color:#8C7350;
+
+}
+
+.contato{
+
+background:#EFE8DF;
+border-radius:20px;
+padding:60px;
+
+}
+
+.info{
+
+margin:20px 0;
+font-size:18px;
+
+}
+
+footer{
+
+background:#D8CCBC;
+padding:30px;
+text-align:center;
+
+}
+
+@media(max-width:900px){
+
+.hero h1{
+
+font-size:48px;
+
+}
+
+.sobre{
+
+grid-template-columns:1fr;
+
+}
+
+header{
+
+flex-direction:column;
+
+}
+
+nav{
+
+margin-top:15px;
+
+}
+
+nav a{
+
+margin:10px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Sua Clínica</div>
+
+<nav>
+
+<a href="#inicio">Início</a>
+<a href="#sobre">Sobre</a>
+<a href="#procedimentos">Procedimentos</a>
+<a href="#contato">Contato</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<div>
+
+<h1>Seu sorriso merece excelência.</h1>
+
+<p>
+
+Odontologia estética de alto padrão, focada em transformar sorrisos com naturalidade,
+sofisticação e tecnologia.
+
+</p>
+
+<a href="#contato" class="botao">Agendar Avaliação</a>
+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<h2 class="titulo">Sobre Mim</h2>
+
+<div class="sobre">
+
+<img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80">
+
+<div>
+
+<p>
+
+Aqui você poderá escrever sua história, sua formação,
+especializações e sua filosofia de atendimento.
+
+Conte como nasceu sua paixão pela odontologia e como
+você busca oferecer uma experiência acolhedora e exclusiva.
+
+O consultório foi pensado para proporcionar conforto,
+segurança e atendimento personalizado.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="procedimentos">
+
+<h2 class="titulo">Procedimentos</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Full Face</h3>
+
+<p>
+Harmonização facial com planejamento individualizado para realçar a beleza natural.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Facetas em Resina</h3>
+
+<p>
+Transformação estética do sorriso de maneira conservadora e altamente natural.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Clareamento Dental</h3>
+
+<p>
+Protocolos modernos para um sorriso mais branco e saudável.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Lentes de Contato Dental</h3>
+
+<p>
+Sorrisos sofisticados com máxima naturalidade.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contato">
+
+<h2 class="titulo">Contato</h2>
+
+<div class="contato">
+
+<div class="info">
+📍 Endereço da Clínica
+</div>
+
+<div class="info">
+📞 (00) 00000-0000
+</div>
+
+<div class="info">
+📧 contato@clinica.com
+</div>
+
+<div class="info">
+Instagram: @suaclinica
+</div>
+
+<a class="botao" href="#">
+Agendar pelo WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 - Todos os direitos reservados.
+
+</footer>
+
+</body>
+</html>
